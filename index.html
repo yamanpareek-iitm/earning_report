@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Quarterly Earnings Report</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Reveal.js core CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js/dist/reveal.css" />
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js/dist/theme/white.css" id="theme" />
+
+  <!-- Highlight.js for syntax highlighting -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/monokai-sublime.min.css" />
+
+  <!-- MathJax for math equations -->
+  <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+  <script id="MathJax-script" async
+    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- Slide 1: Title & email -->
+      <section>
+        <h1>Quarterly Earnings Report</h1>
+        <p>Presented by Financial Institution XYZ</p>
+        <p>Email: <strong>24f2000846@ds.study.iitm.ac.in</strong></p>
+      </section>
+
+      <!-- Slide 2: Markdown slide -->
+      <section data-markdown>
+        <textarea data-template>
+## Key Overview
+
+- Revenue growth of **12%** this quarter
+- Marketing expenses reduced by 8%
+- Net profit margin improved steadily
+
+> “The positive trends reflect effective strategy adjustments.”
+        </textarea>
+      </section>
+
+      <!-- Slide 3: Animated Fragments -->
+      <section>
+        <h2>Highlights</h2>
+        <ul>
+          <li class="fragment fade-in">Q2 Sales reached record high</li>
+          <li class="fragment fade-in">Customer retention improved by 5%</li>
+          <li class="fragment fade-in">Launched two new digital products</li>
+        </ul>
+      </section>
+
+      <!-- Slide 4: Code sample -->
+      <section>
+        <h2>Sample Data Analysis Code (Python)</h2>
+        <pre><code class="python">
+import pandas as pd
+
+df = pd.read_csv('earnings.csv')
+summary = df.describe()
+print(summary)
+        </code></pre>
+      </section>
+
+      <!-- Slide 5: Mathematical equation -->
+      <section>
+        <h2>Financial Metric</h2>
+        <p>Net Profit Margin (NPM):</p>
+        <p>
+          $$ NPM = \frac{Net\:Profit}{Revenue} \times 100\% $$
+        </p>
+      </section>
+
+      <!-- Slide 6: Speaker notes -->
+      <section data-notes="Emphasize revenue growth drivers and discuss marketing cost reductions. Highlight new products' impact on future earnings.">
+        <h2>Speaker Notes</h2>
+        <p>Discuss the strategic initiatives driving the current quarter’s results and expected future trends.</p>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- Reveal.js and plugins -->
+  <script src="https://unpkg.com/reveal.js/dist/reveal.js"></script>
+  <script src="https://unpkg.com/reveal.js/plugin/markdown/markdown.js"></script>
+  <script src="https://unpkg.com/reveal.js/plugin/highlight/highlight.js"></script>
+  <script src="https://unpkg.com/reveal.js/plugin/notes/notes.js"></script>
+
+  <script>
+    Reveal.initialize({
+      hash: true,
+      plugins: [RevealMarkdown, RevealHighlight, RevealNotes],
+      math: {
+        mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js',
+      }
+    });
+  </script>
+</body>
+
+</html>
